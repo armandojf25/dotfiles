@@ -1,0 +1,16 @@
+[user]
+    name = Armando
+    email = armandojf25@gmail.com
+[core]
+    editor = nvim
+    autocrlf = input
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    lg = log --oneline --graph --decorate
+    last = log -1 HEAD
+[pull]
+    rebase = true
+[init]
+    defaultBranch = main
